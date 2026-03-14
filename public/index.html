@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NemoGramm</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <h1>NemoGramm</h1>
+    <section id="authBlock">
+      <input id="email" placeholder="Email" />
+      <button id="sendCodeBtn">Получить код</button>
+      <input id="code" placeholder="Код из письма" />
+      <button id="loginBtn">Войти</button>
+      <p class="hint">В dev режиме код печатается в консоль сервера.</p>
+    </section>
+
+    <section id="profileBlock" class="hidden">
+      <h3>Профиль</h3>
+      <img id="avatar" class="avatar" src="" alt="avatar" />
+      <input id="avatarInput" type="file" accept="image/*" />
+      <input id="nickname" placeholder="Никнейм" />
+      <input id="username" placeholder="Username" />
+      <button id="saveProfileBtn">Сохранить профиль</button>
+    </section>
+
+    <section id="searchBlock" class="hidden">
+      <h3>Новый чат</h3>
+      <input id="userSearch" placeholder="Найти по username/nickname" />
+      <button id="searchBtn">Найти</button>
+      <ul id="searchResults"></ul>
+    </section>
+
+    <section id="conversationListBlock" class="hidden">
+      <h3>Чаты</h3>
+      <ul id="conversationList"></ul>
+    </section>
+  </aside>
+
+  <main class="chat">
+    <h2 id="chatTitle">Выберите чат</h2>
+    <div id="messages" class="messages"></div>
+    <div class="sendBox hidden" id="sendBox">
+      <input id="messageInput" placeholder="Сообщение..." />
+      <button id="sendBtn">Отправить</button>
+    </div>
+  </main>
+</div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

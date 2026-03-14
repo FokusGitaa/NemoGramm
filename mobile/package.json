@@ -1,0 +1,12 @@
+{
+  "name": "nemogramm-mobile",
+  "private": true,
+  "scripts": {
+    "android": "cap add android && cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.1",
+    "@capacitor/cli": "^6.1.1",
+    "@capacitor/core": "^6.1.1"
+  }
+}
